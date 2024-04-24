@@ -2,7 +2,7 @@
 
 ## Overview
 
-DebugChatFrame is a load-on-demand World of Warcraft AddOn Library designed to help developers by providing a dedicated temporary Chat Frame for logging debug messages. This guide will walk you through the installation, usage, and API functions provided by DebugChatFrame to enhance your addon development process.
+[**DebugChatFrame**](https://legacy.curseforge.com/wow/addons/debugchatframe) is a load-on-demand World of Warcraft AddOn Library designed to help developers by providing a dedicated temporary Chat Frame for logging debug messages. This guide will walk you through the installation, usage, and API functions provided by DebugChatFrame to enhance your addon development process.
 
 ## Installation via CurseForge App
 
