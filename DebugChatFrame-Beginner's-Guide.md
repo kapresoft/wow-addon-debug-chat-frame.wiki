@@ -1,5 +1,3 @@
-# DebugChatFrame User's Guide
-
 ![image](https://github.com/kapresoft/wow-addon-debug-chat-frame/assets/42391379/b615a040-0bf9-46de-8d10-71355ec2d165)
 
 ## Overview
