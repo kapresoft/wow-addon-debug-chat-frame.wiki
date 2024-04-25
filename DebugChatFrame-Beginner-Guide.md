@@ -64,8 +64,8 @@ Before you can log any messages, you must create a new debug frame, which is typ
 local addon, ns = ...
 local module = 'DebugChatFrameExample'
 
---- @type DebugChatFrame
-local dcf = ChatLogFrameInterface
+--- @type DebugChatFrameInterface
+local dcf = DebugChatFrame
 
 --- @type DebugChatFrameOptionsInterface
 local opt = {
