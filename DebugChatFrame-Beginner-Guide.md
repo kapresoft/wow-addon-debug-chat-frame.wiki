@@ -64,6 +64,20 @@ Before you can log any messages, you must create a new debug frame, which is typ
 local addon, ns = ...
 local module = 'DebugChatFrameExample'
 
+--- @type DebugChatFrame
+local dcf = ChatLogFrameInterface
+
+--- @type DebugChatFrameOptionsInterface
+local opt = {
+    addon = addon,
+    chatFrameTabName = 'abp',
+    font = ConsoleMonoCondensedSemiBoldOutline,
+    fontSize = 16,
+    windowAlpha = 0.5,
+    maxLines = 200,
+}
+
+--- @type ChatFrameInterface
 ns.debugFrame = DebugChatFrame:New(opt, function(chatFrame)
    chatFrame:log(module, 'chatFrame:', chatFrame:GetName())
    chatFrame:log(module, 'options:', {1, 2, 3})
