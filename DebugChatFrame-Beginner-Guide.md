@@ -85,6 +85,14 @@ ns.debugFrame = DebugChatFrame:New(opt, function(chatFrame)
 end);
 ```
 
+The available custom fixed-width (monospaced) fonts can be found here
+[Core/Fonts/_Fonts.xmlCore/Fonts/_Fonts.xml](https://github.com/kapresoft/wow-addon-debug-chat-frame/blob/main/Core/Fonts/_Fonts.xml).
+
+- DCF_ConsoleMonoCondensedSemiBold
+- DCF_ConsoleMonoCondensedSemiBoldOutline
+- DCF_ConsoleMonoSemiCondensedBlack
+- DCF_ConsoleMonoSemiCondensedBlackOutline
+
 ### Breakdown of the Code:
 
 #### Define the Module
